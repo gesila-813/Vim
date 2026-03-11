@@ -1,0 +1,15 @@
+artifact_uri: file:///root/autodl-tmp/Vim/mlruns/0/427c6c90a6144b36904404d71a0395c5/artifacts
+end_time: 1734420529964
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 427c6c90a6144b36904404d71a0395c5
+run_name: vim_small_patch16_224_bimambav2_final_pool_mean_abs_pos_embed_with_midclstok_div2
+run_uuid: 427c6c90a6144b36904404d71a0395c5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1734420509158
+status: 3
+tags: []
+user_id: root
